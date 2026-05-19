@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aman Law Firm - Providing elite legal representation with integrity, excellence, and dedication. Schedule a free consultation today.">
+  <title>Aman Law Firm | Elite Legal Representation & Counsel</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons (Embedded custom SVGs for reliability, but using standard styles) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <span><span class="gold-text">Call Today:</span> +1 (800) 555-AMAN</span>
+      <span><span class="gold-text">Office:</span> 100 Wall Street, Suite 2400, New York, NY</span>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <img src="assets/logo.png" alt="Aman Law Firm Logo" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback-nav').style.display='flex';">
+        <div id="logo-fallback-nav" style="display: none; align-items: center; gap: 12px;">
+          <span class="logo-icon">⚖</span>
+          <div class="logo-text">
+            <span class="logo-title">AMAN</span>
+            <span class="logo-subtitle">LAW FIRM</span>
+          </div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#" class="nav-link active">Home</a>
+        <a href="#practice-areas" class="nav-link">Practice Areas</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#case-wins" class="nav-link">Notable Wins</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#faq" class="nav-link">FAQs</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#consultation" class="btn btn-gold">Free Consultation</a>
+      </div>
+      <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">Excellence • Integrity • Dedication</span>
+        <h1 class="hero-title">Navigating Complex Legal Frontiers With <span class="gold-text">Absolute Commitment</span></h1>
+        <p class="hero-subtitle">Aman Law Firm provides sophisticated, results-driven legal counsel for corporate disputes, defense, property, and civil litigation. We stand by you when outcomes matter most.</p>
+        <div class="hero-btns">
+          <a href="#consultation" class="btn btn-gold btn-large">Schedule a Consultation</a>
+          <a href="#practice-areas" class="btn btn-outline btn-large">Explore Practice Areas</a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Floating Stats Bar -->
+    <div class="stats-bar-wrapper">
+      <div class="container">
+        <div class="stats-bar">
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="98">0%</h3>
+            <p class="stat-label">Case Success Rate</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="15">0+</h3>
+            <p class="stat-label">Years of Experience</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="500">0+</h3>
+            <p class="stat-label">Litigated Cases Won</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="45">0M+</h3>
+            <p class="stat-label">Client Awards & Settlements</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas Section -->
+  <section id="practice-areas" class="section practice-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Areas of Expertise</span>
+        <h2 class="section-title">Specialized Legal Practice Areas</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Our trial-tested attorneys provide comprehensive legal services tailored to the unique complexities of your legal challenges.</p>
+      </div>
+
+      <div class="practice-grid">
+        <!-- Card 1 -->
+        <div class="practice-card" data-area="corporate">
+          <div class="card-icon">🏢</div>
+          <h3 class="card-title">Corporate & Business Law</h3>
+          <p class="card-description">M&A, regulatory compliance, corporate governance, venture capital, and complex contract litigation for enterprises.</p>
+          <button class="card-link" onclick="openDrawer('corporate')">Explore Expertise &rarr;</button>
+        </div>
+        <!-- Card 2 -->
+        <div class="practice-card" data-area="criminal">
+          <div class="card-icon">🛡️</div>
+          <h3 class="card-title">Criminal Defense</h3>
+          <p class="card-description">White-collar defense, government investigations, federal trial representation, and robust protection of constitutional rights.</p>
+          <button class="card-link" onclick="openDrawer('criminal')">Explore Expertise &rarr;</button>
+        </div>
+        <!-- Card 3 -->
+        <div class="practice-card" data-area="litigation">
+          <div class="card-icon">🏛️</div>
+          <h3 class="card-title">Civil Litigation</h3>
+          <p class="card-description">High-stakes trial advocacy, commercial disputes, breach of contract, class action suits, and appellate representations.</p>
+          <button class="card-link" onclick="openDrawer('litigation')">Explore Expertise &rarr;</button>
+        </div>
+        <!-- Card 4 -->
+        <div class="practice-card" data-area="realestate">
+          <div class="card-icon">🏡</div>
+          <h3 class="card-title">Real Estate & Property Law</h3>
+          <p class="card-description">Zoning and development approvals, commercial leasing disputes, construction claims, and complex real estate transactions.</p>
+          <button class="card-link" onclick="openDrawer('realestate')">Explore Expertise &rarr;</button>
+        </div>
+        <!-- Card 5 -->
+        <div class="practice-card" data-area="ip">
+          <div class="card-icon">💡</div>
+          <h3 class="card-title">Intellectual Property</h3>
+          <p class="card-description">Patent filing and protection, trademark disputes, copyright infringement litigation, and trade secret enforcement.</p>
+          <button class="card-link" onclick="openDrawer('ip')">Explore Expertise &rarr;</button>
+        </div>
+        <!-- Card 6 -->
+        <div class="practice-card" data-area="family">
+          <div class="card-icon">🤝</div>
+          <h3 class="card-title">Family & Estate Planning</h3>
+          <p class="card-description">High-asset divorce cases, child custody disputes, trust structures, asset protection, and detailed wealth planning.</p>
+          <button class="card-link" onclick="openDrawer('family')">Explore Expertise &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Side Drawer Detail View (Slides in when practice area clicked) -->
+  <div id="detail-drawer" class="drawer">
+    <div class="drawer-overlay" onclick="closeDrawer()"></div>
+    <div class="drawer-content">
+      <button class="drawer-close" onclick="closeDrawer()">&times;</button>
+      <div id="drawer-body">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container about-container">
+      <div class="about-text-content">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">Led by Uncompromising Legal Principles</h2>
+        <div class="section-divider left"></div>
+        <p class="about-paragraph highlight">Aman Law Firm was founded on the belief that premium legal representation requires not just deep technical expertise, but an unyielding commitment to our clients' success.</p>
+        <p class="about-paragraph">Under the direction of Senior Managing Partner Aman, we have built a team of specialized litigators and legal scholars. We handle every file with extreme attention to detail, proactive risk analysis, and aggressive trial preparation. Whether representing multinational corporations or individuals facing complex federal charges, we provide structured strategies designed to secure favorable resolutions.</p>
+        
+        <div class="values-grid">
+          <div class="value-item">
+            <span class="value-number">01</span>
+            <div>
+              <h4 class="value-title">Absolute Confidentiality</h4>
+              <p class="value-desc">Securing client interests under the highest standards of attorney-client privilege.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <span class="value-number">02</span>
+            <div>
+              <h4 class="value-title">Relentless Litigation</h4>
+              <p class="value-desc">We build every single case with full readiness for jury trial from day one.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Partner Portrait Frame -->
+      <div class="about-portrait-area">
+        <div class="portrait-container">
+          <div class="portrait-image-wrapper">
+            <img src="assets/aman-partner.png" alt="Aman, Managing Partner" class="partner-portrait" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'600\' viewBox=\'0 0 100 100\'><rect width=\'100\' height=\'100\' fill=\'%231C2541\'/><circle cx=\'50\' cy=\'40\' r=\'18\' fill=\'%23C5A880\'/><path d=\'M20,80 C20,60 80,60 80,80\' fill=\'%23C5A880\'/><text x=\'50\' y=\'92\' font-size=\'8\' fill=\'%23F4F5F6\' text-anchor=\'middle\' font-family=\'Playfair Display\'>Aman, Managing Partner</text></svg>'">
+            <div class="portrait-info">
+              <h4 class="portrait-name">Aman K. Chaudhary</h4>
+              <p class="portrait-title">Senior Managing Partner</p>
+            </div>
+          </div>
+          <div class="portrait-outline-box"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notable Wins Section -->
+  <section id="case-wins" class="section wins-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Case Studies</span>
+        <h2 class="section-title">Notable Case Wins & Settlements</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">A record of proven success across complex litigations and critical business negotiations.</p>
+      </div>
+
+      <div class="wins-grid">
+        <div class="win-card">
+          <div class="win-tag">Corporate Defense</div>
+          <h3 class="win-amount">$18.4M Settlement</h3>
+          <p class="win-case">Acme Corp v. Technology Solutions</p>
+          <p class="win-desc">Successfully defended against a trade secret infringement claim, negotiating a settlement that protected intellectual property rights and prevented operational shutdown.</p>
+        </div>
+        <div class="win-card">
+          <div class="win-tag">Real Estate Dispute</div>
+          <h3 class="win-amount">Zoning Approval Won</h3>
+          <p class="win-case">In Re: Grand Plaza Retail Complex</p>
+          <p class="win-desc">Secured municipal variance approvals and environmental clearances for a $75M commercial development projects despite vocal local opposition groups.</p>
+        </div>
+        <div class="win-card">
+          <div class="win-tag">Criminal Trial</div>
+          <h3 class="win-amount">All Charges Dismissed</h3>
+          <p class="win-case">State of New York v. Arthur P.</p>
+          <p class="win-desc">Pre-trial dismissal of all federal fraud charges against a high-profile executive after proving critical evidence was collected in violation of the Fourth Amendment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Client Reviews</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Testimonial Slider Wrapper -->
+      <div class="slider-container">
+        <div class="slider-wrapper">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <p class="testimonial-quote">"Working with Aman Law Firm was a game changer for our enterprise. They immediately grasped the technical details of our patent dispute and executed a defense strategy that saved us millions."</p>
+            <div class="testimonial-client">
+              <span class="client-name">David L. Miller</span>
+              <span class="client-position">CEO, NexGen Systems Group</span>
+            </div>
+          </div>
+          
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">"Aman's courtroom composure and preparation is awe-inspiring. He took over my complex commercial real estate breach of contract case and delivered an unconditional victory at trial."</p>
+            <div class="testimonial-client">
+              <span class="client-name">Elena Rostova</span>
+              <span class="client-position">President, Rostova Development Co.</span>
+            </div>
+          </div>
+          
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <p class="testimonial-quote">"In my darkest hour, facing aggressive federal investigations, the attorneys at Aman Law Firm provided stellar defense. They dismantled the prosecution's case line-by-line."</p>
+            <div class="testimonial-client">
+              <span class="client-name">Marcus Vance</span>
+              <span class="client-position">Co-Founder, Capital Holdings Ltd.</span>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" aria-label="Previous Slide">&larr;</button>
+          <div class="slider-dots">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+          </div>
+          <button class="slider-btn next-btn" aria-label="Next Slide">&rarr;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Common Inquiries</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="faq-accordion-list">
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What are the initial consultation fees at Aman Law Firm?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Our initial evaluations for corporate, civil litigation, and criminal defense matters are completely complimentary. During this call, we review the high-level details of your case to determine if our firm is the correct fit for representation.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does billing and retainer fee structures operate?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Depending on the case type, we work on hourly rates, fixed-retainer fee schedules, or contingency fee arrangements (mainly in select high-value commercial recovery suits). All fee structures are discussed and detailed in a written Engagement Agreement before any work commences.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How quickly can I expect response updates regarding my case?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We pride ourselves on prompt communications. Our policy guarantees updates within 24 hours of any material development. Clients are also assigned a dedicated paralegal and partner-in-charge to field direct calls during standard business hours.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you represent clients outside the New York state jurisdiction?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, while our primary offices are located in Manhattan, we frequently represent national and international entities in federal courts or via pro hac vice admission in other state jurisdictions across the country.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Book Consultation Form Section -->
+  <section id="consultation" class="section consultation-section">
+    <div class="container consultation-container">
+      <div class="consultation-info">
+        <span class="section-tag">Take Action</span>
+        <h2 class="section-title text-white">Secure Your Council Today</h2>
+        <p class="consultation-desc">Do not wait until a dispute escalates. Fill out our consultation request form, and our legal intake team will contact you within 2 business hours to review your options.</p>
+        
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="detail-icon">📞</div>
+            <div>
+              <h4>Direct Call</h4>
+              <p>+1 (800) 555-AMAN</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="detail-icon">✉️</div>
+            <div>
+              <h4>Email Intake</h4>
+              <p>intake@amanlawfirm.com</p>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="detail-icon">📅</div>
+            <div>
+              <h4>Operating Hours</h4>
+              <p>Monday - Friday: 8:00 AM - 7:00 PM EST</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="consultation-form-wrapper">
+        <form id="booking-form" class="consultation-form">
+          <h3 class="form-title">Consultation Request</h3>
+          
+          <div class="form-group">
+            <label for="client-name">Full Name *</label>
+            <input type="text" id="client-name" name="name" required placeholder="Johnathan Doe">
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-email">Email Address *</label>
+              <input type="email" id="client-email" name="email" required placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+              <label for="client-phone">Phone Number *</label>
+              <input type="tel" id="client-phone" name="phone" required placeholder="(212) 555-0199">
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="case-category">Legal Practice Area *</label>
+              <select id="case-category" name="category" required>
+                <option value="" disabled selected>Select Area...</option>
+                <option value="Corporate & Business">Corporate & Business Law</option>
+                <option value="Criminal Defense">Criminal Defense</option>
+                <option value="Civil Litigation">Civil Litigation</option>
+                <option value="Real Estate">Real Estate & Property</option>
+                <option value="Intellectual Property">Intellectual Property</option>
+                <option value="Family Law">Family & Estate Planning</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-date">Preferred Date *</label>
+              <input type="date" id="booking-date" name="date" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="booking-time">Preferred Consultation Time *</label>
+            <select id="booking-time" name="time" required>
+              <option value="" disabled selected>Select Time Slot...</option>
+              <option value="Morning (9:00 AM - 12:00 PM)">Morning (9:00 AM - 12:00 PM)</option>
+              <option value="Midday (12:00 PM - 3:00 PM)">Midday (12:00 PM - 3:00 PM)</option>
+              <option value="Afternoon (3:00 PM - 5:00 PM)">Afternoon (3:00 PM - 5:00 PM)</option>
+              <option value="Late Evening (5:00 PM - 7:00 PM)">Late Evening (5:00 PM - 7:00 PM)</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="case-details">Brief Case Overview</label>
+            <textarea id="case-details" name="details" rows="3" placeholder="Please provide a brief outline of the dispute or legal requirements..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-gold btn-full">Submit Confidential Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Confirmation Modal -->
+  <div id="success-modal" class="modal">
+    <div class="modal-content text-center">
+      <span class="modal-icon">✓</span>
+      <h3 class="modal-title">Request Successfully Logged</h3>
+      <p class="modal-message">Your consultation request has been secured in our system under the reference: <strong id="booking-ref-id" class="gold-text">ALF-XXXX</strong>.</p>
+      <p class="modal-desc">Our intake specialist will call you at your preferred time slot on your selected date. A confirmation log has been added to our records.</p>
+      <button class="btn btn-gold" onclick="closeModal()">Return to Website</button>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer class="main-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">
+          <img src="assets/logo.png" alt="Aman Law Firm Logo" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback-footer').style.display='flex';">
+          <div id="logo-fallback-footer" style="display: none; align-items: center; gap: 12px;">
+            <span class="logo-icon">⚖</span>
+            <div class="logo-text">
+              <span class="logo-title text-white">AMAN</span>
+              <span class="logo-subtitle">LAW FIRM</span>
+            </div>
+          </div>
+        </a>
+        <p class="footer-desc">Elite counsel, aggressive representation, and thorough litigation tactics for sophisticated clients nationwide.</p>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-icon" aria-label="Twitter">tw</a>
+          <a href="#" class="social-icon" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links-list">
+          <li><a href="#">Home</a></li>
+          <li><a href="#practice-areas">Practice Areas</a></li>
+          <li><a href="#about">About Our Firm</a></li>
+          <li><a href="#case-wins">Notable Victories</a></li>
+          <li><a href="#faq">Client FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4 class="footer-heading">Contact Details</h4>
+        <p class="footer-contact-info">
+          100 Wall Street, Suite 2400<br>
+          New York, NY 10005<br><br>
+          <strong>Tel:</strong> +1 (800) 555-AMAN<br>
+          <strong>Email:</strong> counsel@amanlawfirm.com
+        </p>
+      </div>
+
+      <div class="footer-map">
+        <h4 class="footer-heading">Office Location</h4>
+        <div class="mock-map">
+          <!-- Elegant vector schematic of location -->
+          <svg viewBox="0 0 100 60" class="map-vector">
+            <rect width="100" height="60" fill="#1C2541" rx="4"/>
+            <path d="M 0,20 L 100,20 M 0,40 L 100,40 M 30,0 L 30,60 M 70,0 L 70,60" stroke="#0B132B" stroke-width="1.5"/>
+            <circle cx="50" cy="30" r="4" fill="#C5A880"/>
+            <text x="50" y="22" font-size="5" fill="#C5A880" text-anchor="middle" font-weight="bold">100 Wall St</text>
+            <circle cx="50" cy="30" r="1.5" fill="#FFF"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container footer-bottom-content">
+        <p>&copy; 2026 Aman Law Firm LLP. All rights reserved. Attorney Advertising. Prior results do not guarantee a similar outcome.</p>
+        <a href="dashboard.html" class="admin-link">Staff Portal</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

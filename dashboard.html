@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aman Law Firm - Internal consultation request management dashboard.">
+  <title>Consultation Manager | Aman Law Firm</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-body">
+
+  <!-- Dashboard Navigation -->
+  <nav class="dashboard-nav">
+    <div class="container db-nav-content">
+      <a href="index.html" class="logo">
+        <img src="assets/logo.png" alt="Aman Law Firm Logo" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback-db').style.display='flex';">
+        <div id="logo-fallback-db" style="display: none; align-items: center; gap: 12px;">
+          <span class="logo-icon">⚖</span>
+          <div class="logo-text">
+            <span class="logo-title">AMAN</span>
+            <span class="logo-subtitle">LAW FIRM</span>
+          </div>
+        </div>
+      </a>
+      <span class="logo-badge">Staff Dashboard</span>
+      <a href="index.html" class="btn btn-outline" style="padding: 8px 20px; font-size: 12px;">&larr; Main Site</a>
+    </div>
+  </nav>
+
+  <main class="container" style="padding-top: 40px; padding-bottom: 80px;">
+    
+    <!-- Portal Header -->
+    <div style="margin-bottom: 40px;">
+      <h1 style="font-size: 32px; color: var(--white); margin-bottom: 6px;">Consultation Scheduler Intake</h1>
+      <p style="color: var(--text-muted); font-size: 14px;">Review, assign, and update scheduled client consultations. Data is secured via locally stored browser credentials.</p>
+    </div>
+
+    <!-- Metrics Row -->
+    <div class="metrics-row">
+      <div class="metric-card">
+        <span class="metric-card-title">Total Requests</span>
+        <span id="metric-total" class="metric-card-value">0</span>
+      </div>
+      <div class="metric-card highlight-card">
+        <span class="metric-card-title">Pending Action</span>
+        <span id="metric-pending" class="metric-card-value" style="color: #ECC94B;">0</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-card-title">Confirmed Appts</span>
+        <span id="metric-confirmed" class="metric-card-value" style="color: #48BB78;">0</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-card-title">Completed Case Intakes</span>
+        <span id="metric-completed" class="metric-card-value" style="color: #4299E1;">0</span>
+      </div>
+    </div>
+
+    <!-- Filter Controls Bar -->
+    <section class="filter-bar">
+      <div class="filter-group">
+        <label for="search-input">Search Client Name / ID</label>
+        <input type="text" id="search-input" placeholder="Type name, email or ALF-ID...">
+      </div>
+      <div class="filter-group">
+        <label for="filter-category">Practice Area</label>
+        <select id="filter-category">
+          <option value="ALL">All Areas</option>
+          <option value="Corporate & Business">Corporate & Business</option>
+          <option value="Criminal Defense">Criminal Defense</option>
+          <option value="Civil Litigation">Civil Litigation</option>
+          <option value="Real Estate">Real Estate & Property</option>
+          <option value="Intellectual Property">Intellectual Property</option>
+          <option value="Family Law">Family & Estate Planning</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-status">Intake Status</label>
+        <select id="filter-status">
+          <option value="ALL">All Statuses</option>
+          <option value="Pending">Pending Review</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Completed">Completed</option>
+          <option value="Cancelled">Cancelled</option>
+        </select>
+      </div>
+      <div>
+        <button id="reset-filters" class="btn btn-outline" style="padding: 10px 20px; font-size: 13px;">Clear Filters</button>
+      </div>
+    </section>
+
+    <!-- Table Container -->
+    <div class="table-wrapper">
+      <table class="db-table">
+        <thead>
+          <tr>
+            <th>Reference ID</th>
+            <th>Client Details</th>
+            <th>Legal Domain</th>
+            <th>Preferred Schedule</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="bookings-table-body">
+          <!-- Dynamically generated rows -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <!-- Details Overlay Modal -->
+  <div id="details-modal" class="modal">
+    <div class="modal-content" style="max-width: 600px; text-align: left;">
+      <button class="drawer-close" onclick="closeDetailsModal()">&times;</button>
+      <h3 id="modal-client-name" class="modal-title" style="margin-bottom: 4px;">Client Name</h3>
+      <span id="modal-ref-id" class="gold-text" style="font-size: 12px; font-weight: 600; display: block; margin-bottom: 24px;">ALF-2026-0000</span>
+      
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
+        <div>
+          <h5 style="color: var(--accent); font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; margin-bottom: 4px;">Contact Email</h5>
+          <p id="modal-email" style="font-size: 14px;">email@domain.com</p>
+        </div>
+        <div>
+          <h5 style="color: var(--accent); font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; margin-bottom: 4px;">Contact Phone</h5>
+          <p id="modal-phone" style="font-size: 14px;">(555) 000-0000</p>
+        </div>
+        <div>
+          <h5 style="color: var(--accent); font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; margin-bottom: 4px;">Case Category</h5>
+          <p id="modal-category" style="font-size: 14px;">Category Name</p>
+        </div>
+        <div>
+          <h5 style="color: var(--accent); font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; margin-bottom: 4px;">Requested Appointment</h5>
+          <p id="modal-appointment" style="font-size: 14px;">Date - Time</p>
+        </div>
+      </div>
+      
+      <div style="margin-bottom: 30px;">
+        <h5 style="color: var(--accent); font-family: var(--font-sans); font-size: 11px; text-transform: uppercase; margin-bottom: 8px;">Brief Case Overview</h5>
+        <div id="modal-details" style="background-color: var(--primary); border: 1px solid var(--border-color); padding: 16px; border-radius: 2px; font-size: 13px; color: var(--text-muted); min-height: 80px; white-space: pre-wrap;">
+          No case overview details provided.
+        </div>
+      </div>
+      
+      <div style="display: flex; justify-content: flex-end; gap: 10px;">
+        <button class="btn btn-outline" onclick="closeDetailsModal()">Close Details</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
